@@ -38,7 +38,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: backend
-        run: pdm sync --frozen -G test
+        run: pdm sync -G test
 
       - name: Run all tests
         working-directory: backend
